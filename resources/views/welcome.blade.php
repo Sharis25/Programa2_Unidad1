@@ -1,0 +1,60 @@
+@extends('app.inicio')
+@section('title')
+    Login
+@endsection
+@section('contenedor')
+
+
+
+
+
+<div class="container" style= "width: 400px;">
+<form>
+
+  <div class="text-center mb-4" style="border-bottom: 3px solid #778fa9; padding-bottom: 10px;">
+        <h3 class="text-primary">Login</h3>
+  </div>
+
+  <!-- Email input -->
+  <div data-mdb-input-init class="form-outline mb-4">
+    <label class="form-label" for="form2Example1">Correo</label>
+    <input type="email" id="form2Example1" class="form-control" />
+  </div>
+
+  <!-- Password input -->
+  <div data-mdb-input-init class="form-outline mb-4">
+    <label class="form-label" for="form2Example2">Contraseña</label>
+    <input type="password" id="form2Example2" class="form-control" />
+  </div>
+
+  <!-- 2 column grid layout for inline styling -->
+  <div class="row mb-4">
+    <div class="col d-flex justify-content-center">
+      <!-- Checkbox -->
+    </div>
+
+  <!-- Submit button -->
+  <button  type="submit" data-mdb-button-init data-mdb-ripple-init class="btn btn-primary btn-block mb-4">Iniciar</button>
+
+  <!-- Register buttons -->
+  <div class="text-center">
+    <p>eres nuevo? <a href="{{route('reg')}}">Registrar</a></p>
+    <button  type="button" data-mdb-button-init data-mdb-ripple-init class="btn btn-link btn-floating mx-1">
+      <i class="fab fa-facebook-f"></i>
+    </button>
+
+    <button  type="button" data-mdb-button-init data-mdb-ripple-init class="btn btn-link btn-floating mx-1">
+      <i class="fab fa-google"></i>
+    </button>
+
+    <button  type="button" data-mdb-button-init data-mdb-ripple-init class="btn btn-link btn-floating mx-1">
+      <i class="fab fa-twitter"></i>
+    </button>
+
+    <button  type="button" data-mdb-button-init data-mdb-ripple-init class="btn btn-link btn-floating mx-1">
+      <i class="fab fa-github"></i>
+    </button>
+  </div>
+</form>
+@endsection
+</div>
